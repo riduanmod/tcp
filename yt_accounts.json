@@ -1,0 +1,61 @@
+{
+  "delay_between_invites_seconds": 0.7,
+  "accounts": [
+    {
+      "name": "blade",
+      "uid": "4553077699",
+      "password": "Riduan_MFWIE_RiduanOfficialBD_0YCXA",
+      "avatar": 902000181,
+      "badge": 262144
+    },
+    {
+      "name": "kutush", 
+      "uid": "4614289130",
+      "password": "Riduan_EAY9T_RiduanOfficialBD_UIBTE",
+      "avatar": 902000041,
+      "badge": 262144
+    },
+    {
+      "name": "najd", 
+      "uid": "4614289129",
+      "password": "Riduan_TSAU5_RiduanOfficialBD_4BII2",
+      "avatar": 902000041,
+      "badge": 262144
+    },
+    {
+      "name": "flicker",
+      "uid": "4614289135",
+      "password": "Riduan_TFTNV_RiduanOfficialBD_RVQKW",
+      "avatar": 902000057,
+      "badge": 262144
+    },
+    {
+      "name": "kabbo", 
+      "uid": "4614289338",
+      "password": "Riduan_U1XTA_RiduanOfficialBD_IT8UM",
+      "avatar": 902000051,
+      "badge": 32768
+    },
+    {
+      "name": "masud", 
+      "uid": "4614289332",
+      "password": "Riduan_U0HF9_RiduanOfficialBD_Z9VUM",
+      "avatar": 902000094,
+      "badge": 2048
+    },
+    {
+      "name": "tonde", 
+      "uid": "4614289333",
+      "password": "Riduan_1PZIJ_RiduanOfficialBD_K6S6X",
+      "avatar": 902000194,
+      "badge": 32768
+    },
+    {
+      "name": "rrr", 
+      "uid": "4614289495",
+      "password": "Riduan_7Z8CG_RiduanOfficialBD_13PCK",
+      "avatar": 902052010,
+      "badge": 32768
+    }                    
+  ]
+}
